@@ -242,8 +242,8 @@
    "rooms": false,
    "dest": true,
    "es": {
-    "title": "Hotel en Guanacaste, Costa Rica | Tamarindo · Hotel Tama Lodge",
-    "desc": "Hotel en Guanacaste, Costa Rica, ubicado en Tamarindo: tu base para conocer Playa Conchal, Las Minas, Flamingo, Playa Grande y Rincón de la Vieja. A 68 km del aeropuerto de Liberia.",
+    "title": "Hoteles en Guanacaste, Costa Rica: hospédate en Tamarindo | Tama Lodge",
+    "desc": "¿Buscas hoteles en Guanacaste? Hotel Tama Lodge está en Tamarindo, tu base para conocer Playa Conchal, Las Minas, Flamingo, Playa Grande y Rincón de la Vieja. A 68 km del aeropuerto de Liberia.",
     "crumb": "Hotel en Guanacaste",
     "h1": "Hotel en Guanacaste, Costa Rica",
     "sub": "Hospédate en Tamarindo, el corazón de la costa de Guanacaste, y recorre las playas y aventuras más lindas de Costa Rica.",
@@ -251,7 +251,8 @@
     "h2": "Desde Tamarindo, todo Guanacaste está a un paseo de distancia.",
     "p": [
      "Guanacaste es la provincia de las playas en Costa Rica, y Tamarindo es uno de sus pueblos más completos: restaurantes, surf, vida nocturna y tours a pocos minutos.",
-     "Desde Hotel Tama Lodge puedes visitar Playa Conchal, Las Minas, Playa Flamingo, Playa Grande o la Hacienda Guachipelín en Rincón de la Vieja. El Aeropuerto Internacional de Liberia (LIR) está a 68 km, aproximadamente 1 hora y 45 minutos."
+     "Desde Hotel Tama Lodge puedes visitar Playa Conchal, Las Minas, Playa Flamingo, Playa Grande o la Hacienda Guachipelín en Rincón de la Vieja. El Aeropuerto Internacional de Liberia (LIR) está a 68 km, aproximadamente 1 hora y 45 minutos.",
+     "Si estás comparando hoteles en Guanacaste, hospedarte en Tamarindo te deja cerca de la playa, de los tours y de todos los servicios, con precios de reserva directa y atención personal por WhatsApp."
     ],
     "list": [
      "En Tamarindo, Guanacaste",
@@ -277,8 +278,8 @@
     ]
    },
    "en": {
-    "title": "Hotel in Guanacaste, Costa Rica | Tamarindo · Hotel Tama Lodge",
-    "desc": "Hotel in Guanacaste, Costa Rica, located in Tamarindo: your base to explore Playa Conchal, Las Minas, Flamingo, Playa Grande and Rincón de la Vieja. 68 km from Liberia Airport.",
+    "title": "Hotels in Guanacaste, Costa Rica: stay in Tamarindo | Tama Lodge",
+    "desc": "Looking for hotels in Guanacaste? Hotel Tama Lodge is in Tamarindo, your base to explore Playa Conchal, Las Minas, Flamingo, Playa Grande and Rincón de la Vieja. 68 km from Liberia Airport.",
     "crumb": "Hotel in Guanacaste",
     "h1": "Hotel in Guanacaste, Costa Rica",
     "sub": "Stay in Tamarindo, the heart of the Guanacaste coast, and explore Costa Rica's most beautiful beaches and adventures.",
@@ -286,7 +287,8 @@
     "h2": "From Tamarindo, all of Guanacaste is a short drive away.",
     "p": [
      "Guanacaste is Costa Rica's beach province, and Tamarindo is one of its liveliest towns: restaurants, surf, nightlife and tours just minutes away.",
-     "From Hotel Tama Lodge you can visit Playa Conchal, Las Minas, Playa Flamingo, Playa Grande or Hacienda Guachipelín in Rincón de la Vieja. Liberia International Airport (LIR) is 68 km away, about 1 hour 45 minutes."
+     "From Hotel Tama Lodge you can visit Playa Conchal, Las Minas, Playa Flamingo, Playa Grande or Hacienda Guachipelín in Rincón de la Vieja. Liberia International Airport (LIR) is 68 km away, about 1 hour 45 minutes.",
+     "If you're comparing hotels in Guanacaste, staying in Tamarindo keeps you close to the beach, the tours and every service, with direct-booking rates and personal attention on WhatsApp."
     ],
     "list": [
      "In Tamarindo, Guanacaste",
@@ -308,6 +310,182 @@
      [
       "What can I visit from the hotel?",
       "Playa Tamarindo, Playa Grande, Playa Conchal, Las Minas, Playa Flamingo and Rincón de la Vieja, among others."
+     ]
+    ]
+   }
+  },
+  "turismo-tamarindo": {
+   "hero": "cabalgata.webp",
+   "pos": "center 45%",
+   "img1": "ostional.webp",
+   "img2": "mascara.webp",
+   "rooms": false,
+   "dest": true,
+   "es": {
+    "title": "Turismo en Tamarindo, Costa Rica: qué hacer y dónde hospedarte | Tama Lodge",
+    "desc": "Guía de turismo en Tamarindo, Guanacaste: surf, playas, tortugas, volcanes y atardeceres. Hospédate en Hotel Tama Lodge, a 5 minutos de Playa Tamarindo, y te ayudamos con tus tours.",
+    "crumb": "Turismo en Tamarindo",
+    "h1": "Turismo en Tamarindo, Costa Rica",
+    "sub": "Playas, surf, naturaleza y cultura tica: todo lo que puedes hacer en Tamarindo y Guanacaste, con un hotel a 5 minutos de la playa como base.",
+    "k1": "Qué hacer en Tamarindo",
+    "h2": "Tamarindo es uno de los destinos de turismo más completos de Costa Rica.",
+    "p": [
+     "Tamarindo, en la costa del Pacífico de Guanacaste, combina lo mejor del turismo en Costa Rica: playas de arena blanca, olas para todos los niveles, atardeceres de postal, restaurantes y un ambiente relajado de pueblo de playa.",
+     "Desde el hotel puedes tomar clases de surf en Playa Tamarindo, ir a Playa Grande, parte del Parque Nacional Marino Las Baulas, conocer playas como Conchal, Las Minas y Flamingo, o hacer una excursión de aventura al Parque Nacional Rincón de la Vieja. En temporada, el Refugio de Vida Silvestre Ostional recibe las arribadas de tortugas lora.",
+     "Te ayudamos a planear tus tours y traslados por WhatsApp, para que solo te preocupes por disfrutar."
+    ],
+    "list": [
+     "Surf y clases para principiantes",
+     "Playas: Conchal, Las Minas, Flamingo",
+     "Tortugas en Playa Grande y Ostional",
+     "Volcán Rincón de la Vieja"
+    ],
+    "cta": "Te ayudamos a planear tu tour",
+    "wa": "tours",
+    "faq": [
+     [
+      "¿Qué hacer en Tamarindo?",
+      "Surfear o tomar tu primera clase, ver el atardecer en la playa, visitar Playa Grande, Conchal, Las Minas y Flamingo, hacer tours de aventura en Rincón de la Vieja y disfrutar de los restaurantes del pueblo."
+     ],
+     [
+      "¿Cuál es la mejor época para visitar Tamarindo?",
+      "La temporada seca va aproximadamente de diciembre a abril, con días soleados. En la temporada verde el paisaje está más verde, hay menos turistas y las olas suelen ser más grandes."
+     ],
+     [
+      "¿Dónde hospedarse en Tamarindo?",
+      "Hotel Tama Lodge está a 5 minutos de Playa Tamarindo, con piscina, habitaciones con aire acondicionado, Wi‑Fi y parqueo gratis. Te ayudamos a organizar tus tours."
+     ],
+     [
+      "¿Cómo llegar a Tamarindo?",
+      "El aeropuerto más cercano es el Aeropuerto Internacional de Liberia (LIR), a 68 km. También puedes llegar por carretera desde San José."
+     ]
+    ]
+   },
+   "en": {
+    "title": "Tamarindo, Costa Rica tourism: things to do & where to stay | Tama Lodge",
+    "desc": "Tamarindo travel guide, Guanacaste: surf, beaches, sea turtles, volcanoes and sunsets. Stay at Hotel Tama Lodge, 5 minutes from Playa Tamarindo, and we'll help you plan your tours.",
+    "crumb": "Tamarindo tourism",
+    "h1": "Tamarindo, Costa Rica tourism",
+    "sub": "Beaches, surf, nature and Costa Rican culture: everything you can do in Tamarindo and Guanacaste, with a hotel 5 minutes from the beach as your base.",
+    "k1": "Things to do in Tamarindo",
+    "h2": "Tamarindo is one of Costa Rica's most complete travel destinations.",
+    "p": [
+     "Tamarindo, on Guanacaste's Pacific coast, brings together the best of Costa Rica tourism: white-sand beaches, waves for every level, postcard sunsets, restaurants and a laid-back beach-town vibe.",
+     "From the hotel you can take surf lessons at Playa Tamarindo, visit Playa Grande, part of Las Baulas Marine National Park, discover beaches like Conchal, Las Minas and Flamingo, or go on an adventure trip to Rincón de la Vieja National Park. In season, Ostional Wildlife Refuge hosts the olive ridley turtle arribadas.",
+     "We'll help you plan your tours and transfers on WhatsApp, so all you have to do is enjoy."
+    ],
+    "list": [
+     "Surf and beginner lessons",
+     "Beaches: Conchal, Las Minas, Flamingo",
+     "Sea turtles at Playa Grande and Ostional",
+     "Rincón de la Vieja volcano"
+    ],
+    "cta": "Let us plan your tour",
+    "wa": "tours",
+    "faq": [
+     [
+      "What is there to do in Tamarindo?",
+      "Surf or take your first lesson, watch the sunset on the beach, visit Playa Grande, Conchal, Las Minas and Flamingo, go on adventure tours in Rincón de la Vieja and enjoy the town's restaurants."
+     ],
+     [
+      "When is the best time to visit Tamarindo?",
+      "The dry season runs roughly from December to April, with sunny days. In the green season the landscape is lush, there are fewer tourists and the waves are usually bigger."
+     ],
+     [
+      "Where to stay in Tamarindo?",
+      "Hotel Tama Lodge is 5 minutes from Playa Tamarindo, with a pool, air-conditioned rooms, free Wi‑Fi and parking. We'll help you organize your tours."
+     ],
+     [
+      "How do I get to Tamarindo?",
+      "The closest airport is Liberia International Airport (LIR), 68 km away. You can also get there by road from San José."
+     ]
+    ]
+   }
+  },
+  "hospedaje-tamarindo": {
+   "hero": "nomada.webp",
+   "pos": "center 40%",
+   "img1": "room-estudio.webp",
+   "img2": "piscina.webp",
+   "rooms": true,
+   "dest": false,
+   "es": {
+    "title": "Hospedaje en Tamarindo: estadías cortas y largas | Hotel Tama Lodge",
+    "desc": "Hospedaje en Tamarindo, Guanacaste, para vacaciones, fines de semana y estadías largas. Habitaciones con aire acondicionado, estudio con cocina, piscina, Wi‑Fi y parqueo gratis.",
+    "crumb": "Hospedaje en Tamarindo",
+    "h1": "Hospedaje en Tamarindo",
+    "sub": "Alojamiento cómodo y tranquilo a 5 minutos de Playa Tamarindo, ideal para una escapada de fin de semana o una estadía larga en Costa Rica.",
+    "k1": "Tu estadía en Tamarindo",
+    "h2": "Un alojamiento para quedarte unos días… o unas semanas.",
+    "p": [
+     "Hotel Tama Lodge ofrece hospedaje en Tamarindo para parejas, viajeros solos y nómadas digitales. Elige entre Habitación Doble o Estudio Equipado con cocina, ambos con aire acondicionado, baño privado y Wi‑Fi gratis.",
+     "Para estadías largas, el estudio con cocina te permite sentirte como en casa, y las terrazas son perfectas para trabajar en la computadora. Escríbenos por WhatsApp y pregunta por tarifas semanales o mensuales.",
+     "Además tienes piscina, jardín tropical, parqueo gratis, servicio de lavandería y desayuno opcional cada mañana."
+    ],
+    "list": [
+     "Estadías cortas y largas",
+     "Estudio con cocina equipada",
+     "Wi‑Fi para trabajar remoto",
+     "Desayuno opcional por $10"
+    ],
+    "cta": "Pregunta por estadías largas",
+    "wa": "longstay",
+    "faq": [
+     [
+      "¿Tienen tarifas para estadías largas?",
+      "Sí. Escríbenos por WhatsApp con tus fechas y te enviamos las tarifas semanales o mensuales disponibles."
+     ],
+     [
+      "¿El hospedaje incluye cocina?",
+      "El Estudio Equipado tiene cocina con refrigeradora y microondas. La Habitación Doble no incluye cocina."
+     ],
+     [
+      "¿Hay Wi‑Fi para trabajar?",
+      "Sí, el Wi‑Fi es gratis en todo el hotel y hay terrazas cómodas para trabajar."
+     ],
+     [
+      "¿El desayuno está incluido?",
+      "El desayuno es opcional: se sirve de 7:30 a 9:00 a. m. por $10 (₡5.000) e incluye café y jugo natural."
+     ]
+    ]
+   },
+   "en": {
+    "title": "Accommodation in Tamarindo: short and long stays | Hotel Tama Lodge",
+    "desc": "Accommodation in Tamarindo, Guanacaste, for vacations, weekends and long stays. Air-conditioned rooms, a studio with kitchen, pool, free Wi‑Fi and parking.",
+    "crumb": "Accommodation in Tamarindo",
+    "h1": "Accommodation in Tamarindo",
+    "sub": "Comfortable, quiet lodging 5 minutes from Playa Tamarindo, perfect for a weekend getaway or a long stay in Costa Rica.",
+    "k1": "Your stay in Tamarindo",
+    "h2": "A place to stay for a few days… or a few weeks.",
+    "p": [
+     "Hotel Tama Lodge offers accommodation in Tamarindo for couples, solo travelers and digital nomads. Choose a Double Room or an Equipped Studio with kitchen, both with air conditioning, private bathroom and free Wi‑Fi.",
+     "For long stays, the studio with kitchen makes you feel at home, and the terraces are perfect for working on your laptop. Message us on WhatsApp and ask about weekly or monthly rates.",
+     "You'll also enjoy a pool, tropical garden, free parking, laundry service and optional breakfast every morning."
+    ],
+    "list": [
+     "Short and long stays",
+     "Studio with equipped kitchen",
+     "Wi‑Fi for remote work",
+     "Optional breakfast for $10"
+    ],
+    "cta": "Ask about long stays",
+    "wa": "longstay",
+    "faq": [
+     [
+      "Do you offer long-stay rates?",
+      "Yes. Message us on WhatsApp with your dates and we'll send you the available weekly or monthly rates."
+     ],
+     [
+      "Does the accommodation include a kitchen?",
+      "The Equipped Studio has a kitchen with fridge and microwave. The Double Room does not include a kitchen."
+     ],
+     [
+      "Is there Wi‑Fi for working?",
+      "Yes, Wi‑Fi is free throughout the hotel and there are comfortable terraces to work from."
+     ],
+     [
+      "Is breakfast included?",
+      "Breakfast is optional: it's served from 7:30 to 9:00 a.m. for $10 (₡5,000) and includes coffee and fresh juice."
      ]
     ]
    }

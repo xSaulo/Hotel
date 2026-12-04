@@ -23,7 +23,7 @@ export const CONFIG = {
   reviewInbox: 'scalvo2910@gmail.com',
 };
 
-export type RouteKey = 'home' | 'zona' | 'hotel' | 'surf' | 'pool' | 'rooms' | 'guanacaste' | 'review';
+export type RouteKey = 'home' | 'zona' | 'hotel' | 'surf' | 'pool' | 'rooms' | 'guanacaste' | 'tourism' | 'stay' | 'review';
 export const ROUTES: Record<RouteKey, { es: string; en: string; landing?: string }> = {
   home: { es: '/', en: '/en/' },
   zona: { es: '/la-zona/', en: '/en/la-zona/' },
@@ -32,6 +32,8 @@ export const ROUTES: Record<RouteKey, { es: string; en: string; landing?: string
   pool: { es: '/hotel-con-piscina-tamarindo/', en: '/en/hotel-con-piscina-tamarindo/', landing: 'hotel-con-piscina-tamarindo' },
   rooms: { es: '/habitaciones/', en: '/en/habitaciones/', landing: 'habitaciones' },
   guanacaste: { es: '/hotel-guanacaste/', en: '/en/hotel-guanacaste/', landing: 'hotel-guanacaste' },
+  tourism: { es: '/turismo-tamarindo/', en: '/en/turismo-tamarindo/', landing: 'turismo-tamarindo' },
+  stay: { es: '/hospedaje-tamarindo/', en: '/en/hospedaje-tamarindo/', landing: 'hospedaje-tamarindo' },
   review: { es: '/resena/', en: '/en/review/' },
 };
 
@@ -52,7 +54,7 @@ export const META: Record<RouteKey, { title: Txt; desc: Txt; image: string }> = 
   },
   home: {
     title: { es: 'Hotel en Tamarindo, Guanacaste | Hotel Tama Lodge · Piscina a 5 min de la playa', en: 'Hotel in Tamarindo, Costa Rica | Hotel Tama Lodge · Pool, 5 min from the beach' },
-    desc: { es: 'Hotel Tama Lodge en Tamarindo, Guanacaste, Costa Rica: piscina, jardín tropical, Wi‑Fi y parqueo gratis, a 5 minutos de Playa Tamarindo. Reserva directo con nuestra mejor tarifa.', en: 'Hotel Tama Lodge in Tamarindo, Guanacaste, Costa Rica: outdoor pool, tropical garden, free Wi‑Fi and parking, 5 minutes from Playa Tamarindo. Book direct at our best rate.' },
+    desc: { es: 'Hotel Tama Lodge, hotel en Tamarindo, Guanacaste, Costa Rica: hospedaje con piscina, jardín tropical, Wi‑Fi y parqueo gratis, a 5 minutos de Playa Tamarindo. Reserva directo con nuestra mejor tarifa.', en: 'Hotel Tama Lodge, a hotel in Tamarindo, Guanacaste, Costa Rica: accommodation with an outdoor pool, tropical garden, free Wi‑Fi and parking, 5 minutes from Playa Tamarindo. Book direct at our best rate.' },
     image: '/assets/img/og-image.jpg',
   },
   zona: {
@@ -69,13 +71,15 @@ export const META: Record<RouteKey, { title: Txt; desc: Txt; image: string }> = 
   pool: { title: { es: '', en: '' }, desc: { es: '', en: '' }, image: '/assets/img/og-image.jpg' },
   rooms: { title: { es: '', en: '' }, desc: { es: '', en: '' }, image: '/assets/img/og-image.jpg' },
   guanacaste: { title: { es: '', en: '' }, desc: { es: '', en: '' }, image: '/assets/img/og-image.jpg' },
+  tourism: { title: { es: '', en: '' }, desc: { es: '', en: '' }, image: '/assets/img/og-image.jpg' },
+  stay: { title: { es: '', en: '' }, desc: { es: '', en: '' }, image: '/assets/img/og-image.jpg' },
 };
 
 // --- Landings (contenido para búsquedas específicas) ---
 export type LandingCopy = { title: string; desc: string; crumb: string; h1: string; sub: string; k1: string; h2: string; p: string[]; list: string[]; cta: string; wa: string; faq: [string, string][] };
 export type Landing = { hero: string; pos: string; img1: string; img2: string; rooms: boolean; dest: boolean; es: LandingCopy; en: LandingCopy };
 export const LANDINGS = (copy as unknown as { landings: Record<string, Landing> }).landings;
-for (const k of ['surf', 'pool', 'rooms', 'guanacaste'] as RouteKey[]) {
+for (const k of ['surf', 'pool', 'rooms', 'guanacaste', 'tourism', 'stay'] as RouteKey[]) {
   const L = LANDINGS[ROUTES[k].landing!];
   META[k].title = { es: L.es.title, en: L.en.title };
   META[k].desc = { es: L.es.desc, en: L.en.desc };
@@ -180,4 +184,6 @@ export const NAV: { key: RouteKey; label: Txt }[] = [
   { key: 'surf', label: { es: 'Surf en Tamarindo', en: 'Surf in Tamarindo' } },
   { key: 'zona', label: { es: 'Playa Tamarindo y la zona', en: 'Playa Tamarindo & the area' } },
   { key: 'guanacaste', label: { es: 'Descubre Guanacaste', en: 'Discover Guanacaste' } },
+  { key: 'tourism', label: { es: 'Turismo en Tamarindo', en: 'Tamarindo tourism' } },
+  { key: 'stay', label: { es: 'Hospedaje y estadías largas', en: 'Accommodation & long stays' } },
 ];

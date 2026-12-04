@@ -444,6 +444,8 @@ export function Related({ lang, exclude }: { lang: Lang; exclude: string }) {
     { k: 'guanacaste', es: 'Hotel en Guanacaste', en: 'Hotel in Guanacaste' },
     { k: 'zona', es: 'Playa Tamarindo y la zona', en: 'Playa Tamarindo & the area' },
     { k: 'hotel', es: 'El hotel', en: 'The hotel' },
+    { k: 'tourism', es: 'Turismo en Tamarindo', en: 'Tamarindo tourism' },
+    { k: 'stay', es: 'Hospedaje en Tamarindo', en: 'Accommodation in Tamarindo' },
   ];
   return (
     <nav className="related wrap" aria-label={lang === 'es' ? 'Más para tu viaje' : 'More for your trip'}>

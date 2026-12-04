@@ -18,7 +18,12 @@ export function head(key: RouteKey, lang: Lang) {
     telephone: CONFIG.phoneDisplay, email: CONFIG.email,
     address: { '@type': 'PostalAddress', streetAddress: '75V8+M64, Avenida Central', addressLocality: 'Tamarindo', addressRegion: 'Guanacaste', addressCountry: 'CR' },
     hasMap: CONFIG.hotelMaps, sameAs: [CONFIG.instagram],
-    amenityFeature: [['Outdoor pool', 'Piscina al aire libre'], ['Free Wi-Fi', 'Wi-Fi gratis'], ['Free parking', 'Estacionamiento gratis'], ['Air conditioning', 'Aire acondicionado']]
+    description: lang === 'es'
+      ? 'Hotel en Tamarindo, Guanacaste, Costa Rica, a 5 minutos de Playa Tamarindo: habitaciones con aire acondicionado, estudio con cocina, piscina, Wi‑Fi y parqueo gratis.'
+      : 'Hotel in Tamarindo, Guanacaste, Costa Rica, 5 minutes from Playa Tamarindo: air-conditioned rooms, studio with kitchen, pool, free Wi‑Fi and parking.',
+    containedInPlace: { '@type': 'Place', name: 'Tamarindo, Guanacaste, Costa Rica' },
+    availableLanguage: ['es', 'en'],
+    amenityFeature: [['Outdoor pool', 'Piscina al aire libre'], ['Free Wi-Fi', 'Wi-Fi gratis'], ['Free parking', 'Estacionamiento gratis'], ['Air conditioning', 'Aire acondicionado'], ['Optional breakfast', 'Desayuno opcional'], ['Laundry service', 'Servicio de lavandería']]
       .map(([en, es]) => ({ '@type': 'LocationFeatureSpecification', name: lang === 'es' ? es : en, value: true })),
   };
   const ld: object[] = [hotel];
