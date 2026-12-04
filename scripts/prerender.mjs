@@ -29,6 +29,19 @@ for (const r of ssr.routes) {
 }
 fs.writeFileSync(path.join(dist, 'sitemap.xml'), sitemap + '</urlset>\n');
 
+// Redirecciones de direcciones del sitio viejo (GitHub Pages no permite 301: se usa una página que redirige al instante)
+const REDIRECTS = {
+  '/galeria/': '/tama-lodge-hotel/',
+};
+for (const [from, to] of Object.entries(REDIRECTS)) {
+  const url = SITE + to;
+  const html = `<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><title>Hotel Tama Lodge</title><link rel="canonical" href="${url}"><meta name="robots" content="noindex, follow"><meta http-equiv="refresh" content="0; url=${to}"><script>location.replace(${JSON.stringify(to)} + location.hash)</script></head><body><p><a href="${to}">Hotel Tama Lodge</a></p></body></html>`;
+  const out = path.join(dist, from, 'index.html');
+  fs.mkdirSync(path.dirname(out), { recursive: true });
+  fs.writeFileSync(out, html);
+  console.log('↪', from, '→', to);
+}
+
 // 404: GitHub Pages la muestra para direcciones que no existen
 const notFound = fs.readFileSync(path.join(root, 'scripts', '404.html'), 'utf8');
 fs.writeFileSync(path.join(dist, '404.html'), notFound);
